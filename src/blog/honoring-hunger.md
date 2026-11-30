@@ -7,9 +7,11 @@ category: Nourishment
 readTime: 6 min read
 layout: layouts/post.njk
 ---
-Before we dive in, let's get on the same page about what a hunger cue is. We can think of "a hunger cue as an indicator that we want or need to eat." Is this idea synonymous with our stomachs growling as a sign of hunger? It can be, but that is not the whole story. Here is an overview of various ways that our bodies can signal hunger, adapted from the Intuitive Eating book and framework.
+A seemingly simple question such as, “am I hungry right now?” can be so hard to answer in actuality. Why might this question feel so complicated? If contemplating whether you are hungry or not feels hard, has that always been the case? Read on as we break down how our bodies sense hunger, while describing factors that can impact connection to our hunger.
 
 ## How do our bodies sense hunger?
+
+Before we dive in, let's get on the same page about what a hunger cue is. We can think of a hunger cue as an indicator that we want or need to eat. Is this idea synonymous with our stomachs growling as a sign of hunger? It can be, but that is not the whole story. Here is an overview of various ways that our bodies can signal hunger, adapted from the Intuitive Eating book and framework.
 
 ### Physical hunger
 
@@ -49,6 +51,6 @@ How we interact with and talk about food in social situations can impact our abi
 
 ## How can one work towards feeling more connected with their hunger?
 
-Getting in touch with hunger cues and staying connected with them is an ongoing process. "Eating intuitively is a complex, dynamic process that involves a daily commitment to honoring one's need for food." It also looks different for everyone. As a starting point, it may be helpful to reflect on how you are meeting each of your basic needs – food, sleep, water, shelter, safety, security, and more. With food specifically, you could also reflect on your typical day to see if there are times when your pattern of eating could be more regular or consistent, knowing that eating at least every few hours is supportive for regulating our hunger and fullness hormones, as well as digestion. Remember that it is normal for hunger, fullness, and eating to look different from day to day.
+Getting in touch with hunger cues and staying connected with them is an ongoing process. Eating intuitively is a complex, dynamic process that involves a daily commitment to honoring one's need for food. It also looks different for everyone. As a starting point, it may be helpful to reflect on how you are meeting each of your basic needs – food, sleep, water, shelter, safety, security, and more. With food specifically, you could also reflect on your typical day to see if there are times when your pattern of eating could be more regular or consistent, knowing that eating at least every few hours is supportive for regulating our hunger and fullness hormones, as well as digestion. Remember that it is normal for hunger, fullness, and eating to look different from day to day.
 
 If you find yourself curious about how to apply this to your life and would like additional support, reach out to Woven Nutrition to schedule an appointment.
