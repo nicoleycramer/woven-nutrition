@@ -1,0 +1,57 @@
+# ─────────────────────────────────────────────────────────────
+#  FOOTER
+#  Everything that appears in the footer at the bottom of every
+#  page lives here. Edit the text after the colons and save.
+#
+#  Tips:
+#   - Keep the indentation (spaces) exactly as it is.
+#   - If text contains a colon (:), wrap it in "double quotes".
+#   - To add a link, copy an existing "- text: / url:" pair,
+#     paste it where you want it, and change the values.
+#   - To remove a link, delete both of its lines.
+#
+#  The address, email, Instagram and Client Portal link in the
+#  "Contact" column are shared with other pages, so they live in
+#  src/_data/site.json instead.
+# ─────────────────────────────────────────────────────────────
+
+# Short blurb under the "Woven Nutrition" name on the left
+tagline: We offer in-person nutrition counseling in Seattle, as well as virtual counseling throughout Washington State.
+
+# The "Pages" column
+pagesHeading: Pages
+pages:
+  - text: About
+    url: /about/
+  - text: Our Philosophy
+    url: /our-philosophy/
+  - text: Our Team
+    url: /our-team/
+  - text: Services and Rates
+    url: /services-and-rates/
+  - text: FAQ
+    url: /faq/
+  - text: Blog
+    url: /blog/
+  - text: Resources
+    url: /resources/
+  - text: Contact
+    url: /contact/
+    button: true   # shows this link as a highlighted button
+
+# The "Contact" column heading
+contactHeading: Contact
+
+# Bottom line: "© <current year> by ___" (the year updates automatically)
+copyright: Woven Nutrition, PLLC
+
+# Small links along the very bottom
+legalLinks:
+  - text: Website Disclaimer
+    url: https://docs.google.com/document/d/1AbwneRyCwDxxq78TiFflVMPt1zMN9DfYrLROVnLOHkI/edit?tab=t.0
+  - text: Website Privacy Policy
+    url: https://docs.google.com/document/d/1f4zEAQ9pcOfoDMEiSQzqb-ne_F5TWjEHEtUJicaVorA/edit?tab=t.0
+  - text: HIPAA Notice of Privacy Practices
+    url: https://docs.google.com/document/d/1RFdCCmVTp_0HcXCPPQ4llJw_L-SSNfe0TgRqB7XxjVY/edit?tab=t.0
+  - text: No Surprises Act and Good Faith Estimate
+    url: https://docs.google.com/document/d/1T_yzaU8aV_46DBdEdOQLGEtMWRDNaijQikCXw0_1Atk/edit?tab=t.0
