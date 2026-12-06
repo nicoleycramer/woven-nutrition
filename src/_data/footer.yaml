@@ -10,8 +10,8 @@
 #     paste it where you want it, and change the values.
 #   - To remove a link, delete both of its lines.
 #
-#  The address, email, Instagram and Client Portal link in the
-#  "Contact" column are shared with other pages, so they live in
+#  The address, email, phone, fax, Instagram and Client Portal
+#  link in the "Contact" column are shared site-wide, so they live in
 #  src/_data/site.json instead.
 # ─────────────────────────────────────────────────────────────
 

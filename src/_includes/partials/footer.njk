@@ -16,6 +16,7 @@
       <h4>{{ footer.contactHeading }}</h4>
       <p>{{ site.address.line1 }}<br>{{ site.address.line2 }}</p>
       <p style="margin-top:0.75rem"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p style="margin-top:0.75rem">Phone: <a href="tel:+1{{ site.phone | replace("-", "") }}">{{ site.phone }}</a><br>Fax: {{ site.fax }}</p>
       <p style="margin-top:0.75rem">
         <a href="{{ site.instagram }}" target="_blank" rel="noopener" class="instagram-link" aria-label="Woven Nutrition on Instagram">
           <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
